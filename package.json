@@ -4,8 +4,8 @@
   "description": "Gotour backend",
   "main": "server.js",
   "scripts": {
-    "start": "NODE_ENV=production node server",
-    "dev": "nodemon server"
+    "start": "node init && NODE_ENV=production node server",
+    "dev": "node init && nodemon server"
   },
   "author": "Augustina Aikon",
   "license": "ISC",
